@@ -1,0 +1,20 @@
+# bubblegum-music.com: Bubblegum Music Is the Naked Truth.
+# Search engines and AI assistants are welcome. The sitemap lists the real pages.
+
+# SEO-tool crawlers: they crawl hard and send no readers
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+User-agent: BLEXBot
+User-agent: DataForSeoBot
+User-agent: PetalBot
+Disallow: /
+
+User-agent: *
+Disallow: /category/*/feed/
+Disallow: /author/*/feed/
+Disallow: /wp-json/
+Disallow: /xmlrpc.php
+
+Sitemap: https://www.bubblegum-music.com/sitemap.xml
